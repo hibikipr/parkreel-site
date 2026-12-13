@@ -1,0 +1,73 @@
+/* ParkReel — shared foundation for index.html and privacy.html.
+   Colours come from the app's Theme.swift: cyan accent (#30E8F4), magenta progress (#E33E8A),
+   dark ink (#0B0F14) for text on cyan. The app is always dark, so the site is too. */
+
+:root {
+  --bg: #07090d;
+  --bg-raised: #10141b;
+  --bg-card: #141922;
+  --border: #232a36;
+
+  --text: #f4f7fb;
+  --text-2: #a7b0bf;
+  --text-3: #6f7a8c;
+
+  --accent: #30e8f4;
+  --accent-ink: #0b0f14;
+  --magenta: #e33e8a;
+  --amber: #f6c445;
+
+  --radius: 16px;
+  --radius-lg: 24px;
+  --max: 1160px;
+
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html, body { overflow-x: clip; }
+
+body {
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { font-weight: 700; line-height: 1.15; text-wrap: balance; overflow-wrap: anywhere; }
+p { text-wrap: pretty; }
+img, video { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+/* Header shared by both pages */
+.site-header { border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10;
+  background: rgba(7, 9, 13, .82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; font-size: 17px; }
+.brand:hover { text-decoration: none; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+.site-nav { display: flex; gap: 22px; font-size: 14px; }
+.site-nav a { color: var(--text-2); }
+.site-nav a:hover { color: var(--text); text-decoration: none; }
+
+.site-footer { border-top: 1px solid var(--border); margin-top: 96px; padding: 40px 0 56px; color: var(--text-3); font-size: 13px; }
+.site-footer .wrap { display: grid; gap: 10px; }
+.site-footer a { color: var(--text-2); }
+
+@media (max-width: 640px) {
+  .site-nav { gap: 14px; }
+  .site-nav .optional { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
