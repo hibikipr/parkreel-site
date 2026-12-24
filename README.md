@@ -4,7 +4,7 @@ Marketing site for the ParkReel app, served by GitHub Pages at
 [parkreel.townsville.cc](https://parkreel.townsville.cc) (custom domain on the
 `townsville.cc` Cloudflare zone, HTTPS enforced).
 
-**ParkReel is [on the App Store](https://apps.apple.com/us/app/parkreel/id6838046247) for iPhone and iPad.** Apple TV is coming soon.
+**ParkReel is [on the App Store](https://apps.apple.com/us/app/parkreel/id6838046247) for iPhone, iPad and Apple TV.**
 
 - `index.html` — landing page (also the App Store **Support URL**)
 - `privacy.html` — privacy policy (the App Store **Privacy Policy URL**)
